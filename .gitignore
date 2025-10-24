@@ -3,8 +3,13 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# venv
+.localizer
 # C extensions
 *.so
+
+# Dataset
+Data/
 
 # Distribution / packaging
 .Python
